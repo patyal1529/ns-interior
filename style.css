@@ -1,0 +1,47 @@
+/* ==================== CUSTOM STYLES FOR NS INTERIOR ==================== */
+
+/* Active & Inactive Service Tabs */
+.tab-btn {
+  background-color: #ffffff;
+  color: #5A5A5A;
+  border: 1px solid #E5E7EB;
+}
+
+.tab-btn:hover {
+  border-color: #E69B24;
+  color: #9E220E;
+}
+
+.tab-btn.active-tab {
+  background-color: #9E220E;
+  color: #ffffff;
+  border-color: #9E220E;
+  box-shadow: 0 4px 12px rgba(158, 34, 14, 0.2);
+}
+
+/* Active & Inactive Project Filter Buttons */
+.filter-btn {
+  background-color: #ffffff;
+  color: #5A5A5A;
+  border: 1px solid #E5E7EB;
+}
+
+.filter-btn:hover {
+  color: #9E220E;
+  border-color: #E69B24;
+}
+
+.filter-btn.active-filter {
+  background-color: #9E220E;
+  color: #ffffff;
+  border-color: #9E220E;
+}
+
+/* Subtle Card Hover Lift */
+.service-card {
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-4px);
+}
