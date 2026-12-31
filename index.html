@@ -41,35 +41,9 @@
   </script>
 
   <!-- Custom CSS -->
-  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="style.css" />
 </head>
-<body class="font-body text-brand-charcoal bg-white antialiased selection:bg-brand-red selection:text-white">
-
-  <!-- ==================== TOP INFO BAR ==================== -->
-  <div class="bg-brand-red text-white text-xs sm:text-sm py-2 hidden md:block">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center">
-      <div class="flex items-center gap-6">
-        <span class="flex items-center gap-2">
-          <i class="fa-solid fa-location-dot text-brand-goldLight"></i>
-          New Chandigarh, Punjab 140301 (India)
-        </span>
-        <a href="mailto:sales@nsinterior.com" class="hover:text-brand-goldLight transition flex items-center gap-2">
-          <i class="fa-solid fa-envelope text-brand-goldLight"></i>
-          sales@nsinterior.com
-        </a>
-      </div>
-      <div class="flex items-center gap-5">
-        <a href="tel:+919915381141" class="hover:text-brand-goldLight transition flex items-center gap-2 font-medium">
-          <i class="fa-solid fa-phone text-brand-goldLight"></i>
-          +91 99153 81141
-        </a>
-        <a href="https://wa.me/919915381141" target="_blank" class="hover:text-brand-goldLight transition flex items-center gap-1.5">
-          <i class="fa-brands fa-whatsapp text-brand-goldLight text-base"></i>
-          WhatsApp
-        </a>
-      </div>
-    </div>
-  </div>
+<body class="font-body text-brand-charcoal bg-white antialiased overflow-x-hidden selection:bg-brand-red selection:text-white">
 
   <!-- ==================== NAVBAR ==================== -->
   <header id="navbar" class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-gray-100 transition-shadow duration-300">
@@ -102,9 +76,9 @@
 
         <!-- Desktop CTA -->
         <div class="hidden lg:flex items-center gap-3">
-          <button onclick="openQuoteModal()" class="bg-brand-red hover:bg-brand-redDark text-white text-sm font-semibold px-5 py-2.5 rounded-lg transition shadow-sm hover:shadow cursor-pointer">
+          <a href="quote.html" class="bg-brand-red hover:bg-brand-redDark text-white text-sm font-semibold px-5 py-2.5 rounded-lg transition shadow-sm hover:shadow">
             Get a Quote
-          </button>
+          </a>
         </div>
 
         <!-- Mobile Menu Button -->
@@ -123,9 +97,9 @@
       <a href="#projects" class="mobile-link block py-2 px-3 rounded-lg hover:bg-brand-cream hover:text-brand-red font-medium">Projects</a>
       <a href="#contact" class="mobile-link block py-2 px-3 rounded-lg hover:bg-brand-cream hover:text-brand-red font-medium">Contact</a>
       <div class="pt-2 flex flex-col gap-2">
-        <button onclick="openQuoteModal()" class="w-full bg-brand-red text-white font-semibold py-2.5 rounded-lg">
+        <a href="quote.html" class="w-full text-center bg-brand-red text-white font-semibold py-2.5 rounded-lg">
           Get a Free Quote
-        </button>
+        </a>
         <a href="tel:+919915381141" class="w-full text-center border border-brand-red text-brand-red font-semibold py-2.5 rounded-lg">
           Call: 99153 81141
         </a>
@@ -138,47 +112,47 @@
     <!-- Subtle Accent Curve -->
     <div class="absolute top-0 right-0 w-1/3 h-full bg-gradient-to-bl from-brand-gold/15 to-transparent pointer-events-none"></div>
 
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24">
-      <div class="grid lg:grid-cols-12 gap-12 items-center">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 lg:py-24">
+      <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
         <!-- Left Content -->
-        <div class="lg:col-span-6 space-y-6">
-          <div class="inline-flex items-center gap-2 bg-white border border-brand-gold/40 text-brand-red text-xs sm:text-sm font-semibold px-4 py-1.5 rounded-full shadow-sm">
-            <span class="w-2 h-2 rounded-full bg-brand-gold"></span>
+        <div class="lg:col-span-6 space-y-5 sm:space-y-6">
+          <div class="inline-flex items-center gap-2 bg-white border border-brand-gold/40 text-brand-red text-xs sm:text-sm font-semibold px-3.5 sm:px-4 py-1.5 rounded-full shadow-sm">
+            <span class="w-2 h-2 rounded-full bg-brand-gold shrink-0"></span>
             Commercial &amp; Residential Turnkey Specialists
           </div>
 
-          <h1 class="font-heading font-extrabold text-4xl sm:text-5xl lg:text-[54px] text-brand-charcoal leading-[1.12] tracking-tight">
+          <h1 class="font-heading font-extrabold text-3xl sm:text-5xl lg:text-[54px] text-brand-charcoal leading-[1.15] tracking-tight">
             Making Spaces <span class="text-brand-red">Work Better.</span>
           </h1>
 
-          <p class="text-brand-muted text-base sm:text-lg leading-relaxed">
+          <p class="text-brand-muted text-sm sm:text-lg leading-relaxed">
             NS Interior offers complete interior solutions for commercial and residential spaces. We specialize in turnkey interior projects—covering civil work, electrical work, painting, networking, and in-house customized furniture manufacturing under one roof.
           </p>
 
-          <div class="flex flex-wrap items-center gap-4 pt-2">
-            <button onclick="openQuoteModal()" class="bg-brand-red hover:bg-brand-redDark text-white font-semibold px-7 py-3.5 rounded-lg transition shadow-md hover:shadow-lg flex items-center gap-2 cursor-pointer">
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 sm:gap-4 pt-2">
+            <a href="quote.html" class="bg-brand-red hover:bg-brand-redDark text-white font-semibold px-7 py-3.5 rounded-lg transition shadow-md hover:shadow-lg flex items-center justify-center gap-2">
               Plan Your Project
               <i class="fa-solid fa-arrow-right text-sm"></i>
-            </button>
-            <a href="https://wa.me/919915381141?text=Hello%20NS%20Interior,%20I%20would%20like%20to%20discuss%20an%20interior%20project." target="_blank" class="bg-white hover:bg-gray-50 text-brand-charcoal border border-gray-300 font-semibold px-6 py-3.5 rounded-lg transition flex items-center gap-2 shadow-sm">
+            </a>
+            <a href="https://wa.me/919915381141?text=Hello%20NS%20Interior,%20I%20would%20like%20to%20discuss%20an%20interior%20project." target="_blank" class="bg-white hover:bg-gray-50 text-brand-charcoal border border-gray-300 font-semibold px-6 py-3.5 rounded-lg transition flex items-center justify-center gap-2 shadow-sm">
               <i class="fa-brands fa-whatsapp text-green-600 text-lg"></i>
               WhatsApp Us
             </a>
           </div>
 
           <!-- Quick Trust Highlights -->
-          <div class="grid grid-cols-3 gap-4 pt-6 border-t border-gray-200/80">
+          <div class="grid grid-cols-3 gap-2 sm:gap-4 pt-6 border-t border-gray-200/80">
             <div>
-              <p class="font-heading font-bold text-xl sm:text-2xl text-brand-red">Turnkey</p>
-              <p class="text-xs sm:text-sm text-brand-muted">End-to-End Execution</p>
+              <p class="font-heading font-bold text-lg sm:text-2xl text-brand-red">Turnkey</p>
+              <p class="text-[11px] sm:text-sm text-brand-muted">End-to-End Execution</p>
             </div>
             <div>
-              <p class="font-heading font-bold text-xl sm:text-2xl text-brand-red">In-House</p>
-              <p class="text-xs sm:text-sm text-brand-muted">Custom Furniture</p>
+              <p class="font-heading font-bold text-lg sm:text-2xl text-brand-red">In-House</p>
+              <p class="text-[11px] sm:text-sm text-brand-muted">Custom Furniture</p>
             </div>
             <div>
-              <p class="font-heading font-bold text-xl sm:text-2xl text-brand-red">On-Time</p>
-              <p class="text-xs sm:text-sm text-brand-muted">Quality Delivery</p>
+              <p class="font-heading font-bold text-lg sm:text-2xl text-brand-red">On-Time</p>
+              <p class="text-[11px] sm:text-sm text-brand-muted">Quality Delivery</p>
             </div>
           </div>
         </div>
@@ -190,17 +164,17 @@
             <img
               src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1000&q=80"
               alt="Modern Commercial Office Interior by NS Interior"
-              class="w-full h-[380px] sm:h-[460px] object-cover"
+              class="w-full h-[300px] sm:h-[420px] lg:h-[460px] object-cover"
             />
             <div class="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent"></div>
-            <div class="absolute bottom-5 left-5 right-5 bg-white/95 backdrop-blur-sm p-4 rounded-xl shadow-lg flex items-center justify-between gap-4">
+            <div class="absolute bottom-4 left-4 right-4 sm:bottom-5 sm:left-5 sm:right-5 bg-white/95 backdrop-blur-sm p-3.5 sm:p-4 rounded-xl shadow-lg flex items-center justify-between gap-3 sm:gap-4">
               <div>
-                <p class="text-xs font-semibold uppercase tracking-wider text-brand-gold">Complete Solutions</p>
-                <p class="font-heading font-bold text-brand-charcoal text-sm sm:text-base">
+                <p class="text-[11px] sm:text-xs font-semibold uppercase tracking-wider text-brand-gold">Complete Solutions</p>
+                <p class="font-heading font-bold text-brand-charcoal text-xs sm:text-base">
                   From Initial Planning to Final Execution
                 </p>
               </div>
-              <span class="w-10 h-10 shrink-0 rounded-full bg-brand-red/10 text-brand-red flex items-center justify-center">
+              <span class="w-9 h-9 sm:w-10 sm:h-10 shrink-0 rounded-full bg-brand-red/10 text-brand-red flex items-center justify-center">
                 <i class="fa-solid fa-compass-drafting"></i>
               </span>
             </div>
@@ -211,21 +185,21 @@
   </section>
 
   <!-- ==================== KEY SERVICES (6 CARDS) ==================== -->
-  <section id="services" class="py-20 bg-white">
+  <section id="services" class="py-16 sm:py-20 bg-white">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="text-center max-w-2xl mx-auto mb-14">
+      <div class="text-center max-w-2xl mx-auto mb-12 sm:mb-14">
         <span class="text-brand-gold font-semibold text-sm uppercase tracking-widest">What We Do</span>
         <h2 class="font-heading font-bold text-3xl sm:text-4xl text-brand-charcoal mt-2">
           Our Key Services
         </h2>
-        <p class="text-brand-muted mt-3">
+        <p class="text-brand-muted mt-3 text-sm sm:text-base">
           Managing every aspect of commercial and residential interiors under one roof with quality workmanship and timely delivery.
         </p>
       </div>
 
       <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
         <!-- Service 1 -->
-        <div class="service-card p-7 rounded-2xl border border-gray-100 bg-white hover:border-brand-gold/60 hover:shadow-lg transition">
+        <div class="service-card p-6 sm:p-7 rounded-2xl border border-gray-100 bg-white hover:border-brand-gold/60 hover:shadow-lg transition">
           <div class="w-12 h-12 rounded-xl bg-brand-cream text-brand-red flex items-center justify-center text-xl mb-5">
             <i class="fa-solid fa-building"></i>
           </div>
@@ -236,7 +210,7 @@
         </div>
 
         <!-- Service 2 -->
-        <div class="service-card p-7 rounded-2xl border border-gray-100 bg-white hover:border-brand-gold/60 hover:shadow-lg transition">
+        <div class="service-card p-6 sm:p-7 rounded-2xl border border-gray-100 bg-white hover:border-brand-gold/60 hover:shadow-lg transition">
           <div class="w-12 h-12 rounded-xl bg-brand-cream text-brand-red flex items-center justify-center text-xl mb-5">
             <i class="fa-solid fa-house-chimney"></i>
           </div>
@@ -247,7 +221,7 @@
         </div>
 
         <!-- Service 3 -->
-        <div class="service-card p-7 rounded-2xl border border-gray-100 bg-white hover:border-brand-gold/60 hover:shadow-lg transition">
+        <div class="service-card p-6 sm:p-7 rounded-2xl border border-gray-100 bg-white hover:border-brand-gold/60 hover:shadow-lg transition">
           <div class="w-12 h-12 rounded-xl bg-brand-cream text-brand-red flex items-center justify-center text-xl mb-5">
             <i class="fa-solid fa-key"></i>
           </div>
@@ -258,7 +232,7 @@
         </div>
 
         <!-- Service 4 -->
-        <div class="service-card p-7 rounded-2xl border border-gray-100 bg-white hover:border-brand-gold/60 hover:shadow-lg transition">
+        <div class="service-card p-6 sm:p-7 rounded-2xl border border-gray-100 bg-white hover:border-brand-gold/60 hover:shadow-lg transition">
           <div class="w-12 h-12 rounded-xl bg-brand-cream text-brand-red flex items-center justify-center text-xl mb-5">
             <i class="fa-solid fa-bolt"></i>
           </div>
@@ -269,7 +243,7 @@
         </div>
 
         <!-- Service 5 -->
-        <div class="service-card p-7 rounded-2xl border border-gray-100 bg-white hover:border-brand-gold/60 hover:shadow-lg transition">
+        <div class="service-card p-6 sm:p-7 rounded-2xl border border-gray-100 bg-white hover:border-brand-gold/60 hover:shadow-lg transition">
           <div class="w-12 h-12 rounded-xl bg-brand-cream text-brand-red flex items-center justify-center text-xl mb-5">
             <i class="fa-solid fa-network-wired"></i>
           </div>
@@ -280,7 +254,7 @@
         </div>
 
         <!-- Service 6 -->
-        <div class="service-card p-7 rounded-2xl border border-gray-100 bg-white hover:border-brand-gold/60 hover:shadow-lg transition">
+        <div class="service-card p-6 sm:p-7 rounded-2xl border border-gray-100 bg-white hover:border-brand-gold/60 hover:shadow-lg transition">
           <div class="w-12 h-12 rounded-xl bg-brand-cream text-brand-red flex items-center justify-center text-xl mb-5">
             <i class="fa-solid fa-couch"></i>
           </div>
@@ -294,9 +268,9 @@
   </section>
 
   <!-- ==================== DETAILED SOLUTIONS (INTERACTIVE TABS) ==================== -->
-  <section id="detailed-services" class="py-20 bg-brand-cream">
+  <section id="detailed-services" class="py-16 sm:py-20 bg-brand-cream">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="text-center max-w-2xl mx-auto mb-12">
+      <div class="text-center max-w-2xl mx-auto mb-10 sm:mb-12">
         <span class="text-brand-gold font-semibold text-sm uppercase tracking-widest">Scope of Work</span>
         <h2 class="font-heading font-bold text-3xl sm:text-4xl text-brand-charcoal mt-2">
           Specialized Interior &amp; Furniture Solutions
@@ -304,30 +278,30 @@
       </div>
 
       <!-- Tab Buttons -->
-      <div class="flex flex-wrap justify-center gap-3 mb-10" id="service-tabs">
-        <button class="tab-btn active-tab px-5 py-2.5 rounded-full text-sm font-semibold transition cursor-pointer" data-tab="commercial">
+      <div class="flex flex-wrap justify-center gap-2.5 sm:gap-3 mb-8 sm:mb-10" id="service-tabs">
+        <button class="tab-btn active-tab px-4 sm:px-5 py-2 sm:py-2.5 rounded-full text-xs sm:text-sm font-semibold transition cursor-pointer" data-tab="commercial">
           Commercial Interior
         </button>
-        <button class="tab-btn px-5 py-2.5 rounded-full text-sm font-semibold transition cursor-pointer" data-tab="residential">
+        <button class="tab-btn px-4 sm:px-5 py-2 sm:py-2.5 rounded-full text-xs sm:text-sm font-semibold transition cursor-pointer" data-tab="residential">
           Residential Interior
         </button>
-        <button class="tab-btn px-5 py-2.5 rounded-full text-sm font-semibold transition cursor-pointer" data-tab="turnkey">
+        <button class="tab-btn px-4 sm:px-5 py-2 sm:py-2.5 rounded-full text-xs sm:text-sm font-semibold transition cursor-pointer" data-tab="turnkey">
           Turnkey Solutions
         </button>
-        <button class="tab-btn px-5 py-2.5 rounded-full text-sm font-semibold transition cursor-pointer" data-tab="furniture">
+        <button class="tab-btn px-4 sm:px-5 py-2 sm:py-2.5 rounded-full text-xs sm:text-sm font-semibold transition cursor-pointer" data-tab="furniture">
           Furniture Manufacturing
         </button>
       </div>
 
       <!-- Tab Content Box -->
-      <div class="bg-white rounded-2xl shadow-sm border border-gray-100 p-6 sm:p-10">
+      <div class="bg-white rounded-2xl shadow-sm border border-gray-100 p-5 sm:p-10">
         <!-- Tab 1: Commercial -->
         <div id="tab-commercial" class="tab-panel grid lg:grid-cols-12 gap-8 items-center">
           <div class="lg:col-span-6 space-y-5">
             <h3 class="font-heading font-bold text-2xl sm:text-3xl text-brand-charcoal">
               Commercial Interior Work
             </h3>
-            <p class="text-brand-muted">
+            <p class="text-brand-muted text-sm sm:text-base">
               Smart, practical, and professional commercial environments designed to improve productivity and reflect your brand identity.
             </p>
             <ul class="grid sm:grid-cols-2 gap-3 pt-2">
@@ -339,13 +313,13 @@
               <li class="flex items-center gap-2.5 text-sm font-medium"><i class="fa-solid fa-check-circle text-brand-red"></i> Complete Office Setup</li>
             </ul>
             <div class="pt-3">
-              <button onclick="openQuoteModal('Commercial Interior Work')" class="text-brand-red font-semibold text-sm hover:underline inline-flex items-center gap-2 cursor-pointer">
+              <a href="quote.html?category=commercial" class="text-brand-red font-semibold text-sm hover:underline inline-flex items-center gap-2">
                 Discuss Your Commercial Project <i class="fa-solid fa-arrow-right"></i>
-              </button>
+              </a>
             </div>
           </div>
           <div class="lg:col-span-6">
-            <img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=900&q=80" alt="Commercial Office Interior" class="w-full h-72 sm:h-80 object-cover rounded-xl" />
+            <img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=900&q=80" alt="Commercial Office Interior" class="w-full h-60 sm:h-80 object-cover rounded-xl" />
           </div>
         </div>
 
@@ -355,7 +329,7 @@
             <h3 class="font-heading font-bold text-2xl sm:text-3xl text-brand-charcoal">
               Residential Interior Work
             </h3>
-            <p class="text-brand-muted">
+            <p class="text-brand-muted text-sm sm:text-base">
               Warm, comfortable, and well-planned home interiors tailored to your daily lifestyle and space requirements.
             </p>
             <ul class="grid sm:grid-cols-2 gap-3 pt-2">
@@ -367,13 +341,13 @@
               <li class="flex items-center gap-2.5 text-sm font-medium"><i class="fa-solid fa-check-circle text-brand-red"></i> Customized Home Furniture</li>
             </ul>
             <div class="pt-3">
-              <button onclick="openQuoteModal('Residential Interior Work')" class="text-brand-red font-semibold text-sm hover:underline inline-flex items-center gap-2 cursor-pointer">
+              <a href="quote.html?category=residential" class="text-brand-red font-semibold text-sm hover:underline inline-flex items-center gap-2">
                 Discuss Your Home Interior <i class="fa-solid fa-arrow-right"></i>
-              </button>
+              </a>
             </div>
           </div>
           <div class="lg:col-span-6">
-            <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=900&q=80" alt="Residential Home Interior" class="w-full h-72 sm:h-80 object-cover rounded-xl" />
+            <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=900&q=80" alt="Residential Home Interior" class="w-full h-60 sm:h-80 object-cover rounded-xl" />
           </div>
         </div>
 
@@ -383,7 +357,7 @@
             <h3 class="font-heading font-bold text-2xl sm:text-3xl text-brand-charcoal">
               Turnkey Interior Solutions
             </h3>
-            <p class="text-brand-muted">
+            <p class="text-brand-muted text-sm sm:text-base">
               Single-point responsibility from bare shell to ready-to-move-in space—saving you time, coordination hassle, and delays.
             </p>
             <ul class="grid sm:grid-cols-2 gap-3 pt-2">
@@ -396,13 +370,13 @@
               <li class="flex items-center gap-2.5 text-sm font-medium"><i class="fa-solid fa-check-circle text-brand-red"></i> Finishing &amp; Installation</li>
             </ul>
             <div class="pt-3">
-              <button onclick="openQuoteModal('Turnkey Interior Solutions')" class="text-brand-red font-semibold text-sm hover:underline inline-flex items-center gap-2 cursor-pointer">
+              <a href="quote.html?category=turnkey" class="text-brand-red font-semibold text-sm hover:underline inline-flex items-center gap-2">
                 Request Turnkey Estimate <i class="fa-solid fa-arrow-right"></i>
-              </button>
+              </a>
             </div>
           </div>
           <div class="lg:col-span-6">
-            <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80" alt="Turnkey Interior Execution" class="w-full h-72 sm:h-80 object-cover rounded-xl" />
+            <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80" alt="Turnkey Interior Execution" class="w-full h-60 sm:h-80 object-cover rounded-xl" />
           </div>
         </div>
 
@@ -412,7 +386,7 @@
             <h3 class="font-heading font-bold text-2xl sm:text-3xl text-brand-charcoal">
               Furniture Manufacturing
             </h3>
-            <p class="text-brand-muted">
+            <p class="text-brand-muted text-sm sm:text-base">
               Made-to-order commercial and residential furniture built with durable materials, clean finishes, and exact dimensions.
             </p>
             <ul class="grid sm:grid-cols-2 gap-3 pt-2">
@@ -425,13 +399,13 @@
               <li class="flex items-center gap-2.5 text-sm font-medium sm:col-span-2"><i class="fa-solid fa-check-circle text-brand-red"></i> Customized Furniture as per Requirements</li>
             </ul>
             <div class="pt-3">
-              <button onclick="openQuoteModal('Furniture Manufacturing')" class="text-brand-red font-semibold text-sm hover:underline inline-flex items-center gap-2 cursor-pointer">
+              <a href="quote.html?category=furniture" class="text-brand-red font-semibold text-sm hover:underline inline-flex items-center gap-2">
                 Order Custom Furniture <i class="fa-solid fa-arrow-right"></i>
-              </button>
+              </a>
             </div>
           </div>
           <div class="lg:col-span-6">
-            <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=900&q=80" alt="Customized Furniture Manufacturing" class="w-full h-72 sm:h-80 object-cover rounded-xl" />
+            <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=900&q=80" alt="Customized Furniture Manufacturing" class="w-full h-60 sm:h-80 object-cover rounded-xl" />
           </div>
         </div>
       </div>
@@ -439,19 +413,19 @@
   </section>
 
   <!-- ==================== ABOUT US & WHY CHOOSE US ==================== -->
-  <section id="about" class="py-20 bg-white">
+  <section id="about" class="py-16 sm:py-20 bg-white">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="grid lg:grid-cols-12 gap-12 items-start">
+      <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-start">
         <!-- About Us -->
         <div class="lg:col-span-6 space-y-5">
           <span class="text-brand-gold font-semibold text-sm uppercase tracking-widest">About NS Interior</span>
           <h2 class="font-heading font-bold text-3xl sm:text-4xl text-brand-charcoal">
             Practical Design, Proper Execution, Built to Last.
           </h2>
-          <p class="text-brand-muted leading-relaxed">
+          <p class="text-brand-muted leading-relaxed text-sm sm:text-base">
             NS Interior is a complete interior and furniture solutions company serving commercial and residential clients. We undertake all types of interior projects, including civil, electrical, painting, networking, and complete turnkey execution.
           </p>
-          <p class="text-brand-muted leading-relaxed">
+          <p class="text-brand-muted leading-relaxed text-sm sm:text-base">
             Along with interior services, we also specialize in furniture manufacturing and customized furniture solutions as per individual project requirements. Our approach is focused on practical solutions, quality workmanship, proper execution, and customer satisfaction. We aim to make every space functional, comfortable, and well-designed.
           </p>
           <div class="pt-2">
@@ -463,7 +437,7 @@
         </div>
 
         <!-- Why Choose Us -->
-        <div class="lg:col-span-6 bg-brand-cream rounded-2xl p-7 sm:p-9 border border-brand-gold/25">
+        <div class="lg:col-span-6 bg-brand-cream rounded-2xl p-6 sm:p-9 border border-brand-gold/25">
           <span class="text-brand-red font-semibold text-sm uppercase tracking-widest">Why Choose Us</span>
           <h3 class="font-heading font-bold text-2xl text-brand-charcoal mt-1 mb-6">
             What Sets NS Interior Apart
@@ -505,7 +479,7 @@
   </section>
 
   <!-- ==================== PROJECTS / PORTFOLIO SECTION ==================== -->
-  <section id="projects" class="py-20 bg-brand-cream">
+  <section id="projects" class="py-16 sm:py-20 bg-brand-cream">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
         <div>
@@ -528,7 +502,7 @@
       <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6" id="projects-grid">
         <!-- Project 1 -->
         <div class="project-card group relative rounded-2xl overflow-hidden bg-white shadow-sm" data-category="commercial">
-          <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=800&q=80" alt="Corporate Office Setup" class="w-full h-64 object-cover group-hover:scale-105 transition duration-500" />
+          <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=800&q=80" alt="Corporate Office Setup" class="w-full h-56 sm:h-64 object-cover group-hover:scale-105 transition duration-500" />
           <div class="p-5">
             <span class="text-xs font-semibold uppercase text-brand-gold">Commercial</span>
             <h3 class="font-heading font-bold text-lg text-brand-charcoal mt-1">Corporate Office &amp; Workstations</h3>
@@ -537,7 +511,7 @@
 
         <!-- Project 2 -->
         <div class="project-card group relative rounded-2xl overflow-hidden bg-white shadow-sm" data-category="residential">
-          <img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=800&q=80" alt="Modular Kitchen" class="w-full h-64 object-cover group-hover:scale-105 transition duration-500" />
+          <img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=800&q=80" alt="Modular Kitchen" class="w-full h-56 sm:h-64 object-cover group-hover:scale-105 transition duration-500" />
           <div class="p-5">
             <span class="text-xs font-semibold uppercase text-brand-gold">Residential</span>
             <h3 class="font-heading font-bold text-lg text-brand-charcoal mt-1">Modern Modular Kitchen</h3>
@@ -546,7 +520,7 @@
 
         <!-- Project 3 -->
         <div class="project-card group relative rounded-2xl overflow-hidden bg-white shadow-sm" data-category="furniture">
-          <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=800&q=80" alt="Customized Bedroom Furniture" class="w-full h-64 object-cover group-hover:scale-105 transition duration-500" />
+          <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=800&q=80" alt="Customized Bedroom Furniture" class="w-full h-56 sm:h-64 object-cover group-hover:scale-105 transition duration-500" />
           <div class="p-5">
             <span class="text-xs font-semibold uppercase text-brand-gold">Furniture</span>
             <h3 class="font-heading font-bold text-lg text-brand-charcoal mt-1">Custom Wardrobes &amp; Bedroom Units</h3>
@@ -555,7 +529,7 @@
 
         <!-- Project 4 -->
         <div class="project-card group relative rounded-2xl overflow-hidden bg-white shadow-sm" data-category="commercial">
-          <img src="https://images.unsplash.com/photo-1517502884422-41eaead166d4?auto=format&fit=crop&w=800&q=80" alt="Conference Room" class="w-full h-64 object-cover group-hover:scale-105 transition duration-500" />
+          <img src="https://images.unsplash.com/photo-1517502884422-41eaead166d4?auto=format&fit=crop&w=800&q=80" alt="Conference Room" class="w-full h-56 sm:h-64 object-cover group-hover:scale-105 transition duration-500" />
           <div class="p-5">
             <span class="text-xs font-semibold uppercase text-brand-gold">Commercial</span>
             <h3 class="font-heading font-bold text-lg text-brand-charcoal mt-1">Conference Room &amp; Cabins</h3>
@@ -564,7 +538,7 @@
 
         <!-- Project 5 -->
         <div class="project-card group relative rounded-2xl overflow-hidden bg-white shadow-sm" data-category="residential">
-          <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=800&q=80" alt="Living Room & TV Unit" class="w-full h-64 object-cover group-hover:scale-105 transition duration-500" />
+          <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=800&q=80" alt="Living Room & TV Unit" class="w-full h-56 sm:h-64 object-cover group-hover:scale-105 transition duration-500" />
           <div class="p-5">
             <span class="text-xs font-semibold uppercase text-brand-gold">Residential</span>
             <h3 class="font-heading font-bold text-lg text-brand-charcoal mt-1">Living Room &amp; TV Unit</h3>
@@ -573,7 +547,7 @@
 
         <!-- Project 6 -->
         <div class="project-card group relative rounded-2xl overflow-hidden bg-white shadow-sm" data-category="furniture">
-          <img src="https://images.unsplash.com/photo-1518455027359-f3f8164ba6bd?auto=format&fit=crop&w=800&q=80" alt="Executive Desk" class="w-full h-64 object-cover group-hover:scale-105 transition duration-500" />
+          <img src="https://images.unsplash.com/photo-1518455027359-f3f8164ba6bd?auto=format&fit=crop&w=800&q=80" alt="Executive Desk" class="w-full h-56 sm:h-64 object-cover group-hover:scale-105 transition duration-500" />
           <div class="p-5">
             <span class="text-xs font-semibold uppercase text-brand-gold">Furniture</span>
             <h3 class="font-heading font-bold text-lg text-brand-charcoal mt-1">Executive Desks &amp; Reception Counters</h3>
@@ -584,16 +558,16 @@
   </section>
 
   <!-- ==================== CONTACT SECTION ==================== -->
-  <section id="contact" class="py-20 bg-white">
+  <section id="contact" class="py-16 sm:py-20 bg-white">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="grid lg:grid-cols-12 gap-12">
+      <div class="grid lg:grid-cols-12 gap-10 lg:gap-12">
         <!-- Contact Info -->
         <div class="lg:col-span-5 space-y-6">
           <span class="text-brand-gold font-semibold text-sm uppercase tracking-widest">Get In Touch</span>
           <h2 class="font-heading font-bold text-3xl sm:text-4xl text-brand-charcoal">
             Let's Build Your Space Together
           </h2>
-          <p class="text-brand-muted leading-relaxed">
+          <p class="text-brand-muted leading-relaxed text-sm sm:text-base">
             Planning a new interior project or looking for customized furniture? Get in touch with NS Interior for complete interior and furniture solutions.
           </p>
 
@@ -619,17 +593,17 @@
               <div>
                 <p class="text-xs uppercase font-semibold text-brand-muted">Email Us</p>
                 <div class="flex flex-col space-y-1">
-                  <a href="mailto:sales@nsinterior.com" class="font-medium text-brand-charcoal hover:text-brand-red transition">
+                  <a href="mailto:sales@nsinterior.com" class="font-medium text-brand-charcoal hover:text-brand-red transition break-all">
                     sales@nsinterior.com
                   </a>
-                  <a href="mailto:nsinterior9915@gmail.com" class="font-medium text-brand-charcoal hover:text-brand-red transition">
+                  <a href="mailto:nsinterior9915@gmail.com" class="font-medium text-brand-charcoal hover:text-brand-red transition break-all">
                     nsinterior9915@gmail.com
                   </a>
                 </div>
               </div>
             </div>
 
-            <!-- Location -->
+            <!-- Location & Google Page -->
             <div class="flex items-start gap-4">
               <div class="w-11 h-11 rounded-xl bg-brand-cream text-brand-red flex items-center justify-center shrink-0">
                 <i class="fa-solid fa-location-dot"></i>
@@ -639,13 +613,18 @@
                 <p class="font-medium text-brand-charcoal">
                   New Chandigarh, Punjab 140301 (India)
                 </p>
+                <a href="https://share.google/5W5vP6XYbS1Xd6Ckr" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-sm font-semibold text-brand-red hover:underline mt-1">
+                  <i class="fa-brands fa-google"></i>
+                  View on Google
+                  <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+                </a>
               </div>
             </div>
           </div>
         </div>
 
         <!-- Inquiry Form -->
-        <div class="lg:col-span-7 bg-brand-cream p-7 sm:p-10 rounded-2xl border border-gray-100">
+        <div class="lg:col-span-7 bg-brand-cream p-6 sm:p-10 rounded-2xl border border-gray-100">
           <h3 class="font-heading font-bold text-2xl text-brand-charcoal mb-6">
             Send Us Your Requirement
           </h3>
@@ -694,7 +673,7 @@
   </section>
 
   <!-- ==================== FOOTER ==================== -->
-  <footer class="bg-[#1A1412] text-gray-300 pt-16 pb-8">
+  <footer class="bg-[#1A1412] text-gray-300 pt-14 sm:pt-16 pb-24 sm:pb-8">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-white/10">
         <!-- Brand -->
@@ -734,7 +713,7 @@
           </ul>
         </div>
 
-        <!-- Contact Details (Both Emails + Card Info) -->
+        <!-- Contact Details (Both Emails + Card Info + Google) -->
         <div>
           <h4 class="font-heading font-bold text-white mb-4">Contact Us</h4>
           <ul class="space-y-3 text-sm">
@@ -753,9 +732,15 @@
             <li class="flex items-start gap-3">
               <i class="fa-solid fa-envelope text-brand-gold mt-1"></i>
               <div class="flex flex-col space-y-1">
-                <a href="mailto:sales@nsinterior.com" class="hover:text-white transition">sales@nsinterior.com</a>
-                <a href="mailto:nsinterior9915@gmail.com" class="hover:text-white transition">nsinterior9915@gmail.com</a>
+                <a href="mailto:sales@nsinterior.com" class="hover:text-white transition break-all">sales@nsinterior.com</a>
+                <a href="mailto:nsinterior9915@gmail.com" class="hover:text-white transition break-all">nsinterior9915@gmail.com</a>
               </div>
+            </li>
+            <li class="flex items-center gap-3">
+              <i class="fa-brands fa-google text-brand-gold"></i>
+              <a href="https://share.google/5W5vP6XYbS1Xd6Ckr" target="_blank" rel="noopener noreferrer" class="hover:text-white transition">
+                Find Us on Google
+              </a>
             </li>
           </ul>
         </div>
@@ -768,15 +753,27 @@
     </div>
   </footer>
 
-  <!-- ==================== FLOATING WHATSAPP BUTTON ==================== -->
-  <a
-    href="https://wa.me/919915381141?text=Hello%20NS%20Interior,%20I%20would%20like%20to%20enquire%20about%20interior%20work."
-    target="_blank"
-    aria-label="Chat on WhatsApp"
-    class="fixed bottom-6 right-6 z-40 w-14 h-14 rounded-full bg-[#25D366] hover:bg-[#1EBE5D] text-white flex items-center justify-center text-2xl shadow-xl transition hover:scale-105"
-  >
-    <i class="fa-brands fa-whatsapp"></i>
-  </a>
+  <!-- ==================== FLOATING CALL & WHATSAPP BUTTONS ==================== -->
+  <div class="fixed bottom-5 right-4 sm:bottom-6 sm:right-6 z-40 flex flex-col gap-3">
+    <!-- Floating Phone Button -->
+    <a
+      href="tel:+919915381141"
+      aria-label="Call NS Interior"
+      class="w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-brand-red hover:bg-brand-redDark text-white flex items-center justify-center text-lg sm:text-xl shadow-xl transition hover:scale-105"
+    >
+      <i class="fa-solid fa-phone"></i>
+    </a>
+
+    <!-- Floating WhatsApp Button -->
+    <a
+      href="https://wa.me/919915381141?text=Hello%20NS%20Interior,%20I%20would%20like%20to%20enquire%20about%20interior%20work."
+      target="_blank"
+      aria-label="Chat on WhatsApp"
+      class="w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-[#25D366] hover:bg-[#1EBE5D] text-white flex items-center justify-center text-2xl shadow-xl transition hover:scale-105"
+    >
+      <i class="fa-brands fa-whatsapp"></i>
+    </a>
+  </div>
 
   <!-- ==================== QUOTE MODAL ==================== -->
   <div id="quote-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/60 backdrop-blur-sm p-4">
@@ -806,6 +803,6 @@
   </div>
 
   <!-- Custom JS -->
-  <script src="assets/js/main.js"></script>
+  <script src="main.js"></script>
 </body>
 </html>

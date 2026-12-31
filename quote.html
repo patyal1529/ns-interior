@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Request a Project Quote | NS Interior</title>
+  <meta name="description" content="Select your commercial, residential, turnkey, or customized furniture requirements and get a tailored project quote from NS Interior." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              red: '#9E220E',
+              redDark: '#7D1909',
+              gold: '#E69B24',
+              goldLight: '#F6C667',
+              cream: '#FAF7F2',
+              charcoal: '#1F1F1F',
+              muted: '#5A5A5A'
+            }
+          },
+          fontFamily: {
+            heading: ['"Plus Jakarta Sans"', 'sans-serif'],
+            body: ['Inter', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Custom Checkbox Pill Styling */
+    .service-checkbox:checked + label {
+      background-color: #9E220E;
+      color: #ffffff;
+      border-color: #9E220E;
+      box-shadow: 0 4px 10px rgba(158, 34, 14, 0.18);
+    }
+    .service-checkbox:checked + label .check-icon {
+      opacity: 1;
+      transform: scale(1);
+    }
+  </style>
+</head>
+<body class="font-body text-brand-charcoal bg-brand-cream antialiased selection:bg-brand-red selection:text-white">
+
+  <!-- ==================== SIMPLE HEADER ==================== -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-gray-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex justify-between items-center">
+      <a href="index.html" class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-lg bg-gradient-to-br from-brand-red to-brand-gold flex items-center justify-center text-white font-heading font-extrabold text-lg shadow-sm">
+          NS
+        </div>
+        <div>
+          <span class="font-heading font-extrabold text-xl tracking-tight text-brand-red block leading-none">
+            NS Interior
+          </span>
+          <span class="text-[11px] uppercase tracking-wider text-brand-muted font-medium">
+            Project Consultation
+          </span>
+        </div>
+      </a>
+
+      <a href="index.html" class="inline-flex items-center gap-2 text-sm font-semibold text-brand-charcoal hover:text-brand-red transition">
+        <i class="fa-solid fa-arrow-left"></i>
+        Back to Home
+      </a>
+    </div>
+  </header>
+
+  <!-- ==================== PAGE HERO ==================== -->
+  <section class="bg-white border-b border-gray-100 py-10 sm:py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <span class="text-brand-gold font-semibold text-xs sm:text-sm uppercase tracking-widest">
+        Step-by-Step Project Planner
+      </span>
+      <h1 class="font-heading font-extrabold text-3xl sm:text-4xl text-brand-charcoal mt-2">
+        Tell Us What You Want to <span class="text-brand-red">Build</span>
+      </h1>
+      <p class="text-brand-muted mt-2 max-w-2xl text-sm sm:text-base">
+        Select the interior or furniture services you need below, share your basic project details, and our team will get back to you with a tailored estimate.
+      </p>
+    </div>
+  </section>
+
+  <!-- ==================== MAIN QUOTE BUILDER ==================== -->
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14">
+    <form id="detailed-quote-form" class="grid lg:grid-cols-12 gap-8 items-start">
+
+      <!-- LEFT COLUMN: SERVICE SELECTION (8 COLS) -->
+      <div class="lg:col-span-8 space-y-6">
+
+        <!-- 1. COMMERCIAL INTERIOR WORK -->
+        <div id="cat-commercial" class="category-box bg-white rounded-2xl p-6 sm:p-8 border border-gray-200/80 shadow-sm transition">
+          <div class="flex items-center gap-3 mb-5 pb-4 border-b border-gray-100">
+            <div class="w-10 h-10 rounded-xl bg-brand-cream text-brand-red flex items-center justify-center text-lg">
+              <i class="fa-solid fa-building"></i>
+            </div>
+            <div>
+              <h2 class="font-heading font-bold text-xl text-brand-charcoal">Commercial Interior Work</h2>
+              <p class="text-xs text-brand-muted">Corporate offices, cabins, workstations &amp; complete office setups</p>
+            </div>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-3">
+            <div>
+              <input type="checkbox" id="com-1" name="services" value="Commercial: Corporate Office Interiors" class="service-checkbox hidden" />
+              <label for="com-1" class="flex items-center justify-between px-4 py-3 rounded-xl border border-gray-200 text-sm font-medium cursor-pointer hover:border-brand-gold transition">
+                <span>Corporate Office Interiors</span>
+                <i class="fa-solid fa-check check-icon opacity-0 scale-75 transition"></i>
+              </label>
+            </div>
+            <div>
+              <input type="checkbox" id="com-2" name="services" value="Commercial: Office Cabins & Partitions" class="service-checkbox hidden" />
+              <label for="com-2" class="flex items-center justify-between px-4 py-3 rounded-xl border border-gray-200 text-sm font-medium cursor-pointer hover:border-brand-gold transition">
+                <span>Office Cabins &amp; Partitions</span>
+                <i class="fa-solid fa-check check-icon opacity-0 scale-75 transition"></i>
+              </label>
+            </div>
+            <div>
+              <input type="checkbox" id="com-3" name="services" value="Commercial: Reception Areas" class="service-checkbox hidden" />
+              <label for="com-3" class="flex items-center justify-between px-4 py-3 rounded-xl border border-gray-200 text-sm font-medium cursor-pointer hover:border-brand-gold transition">
+                <span>Reception Areas</span>
+                <i class="fa-solid fa-check check-icon opacity-0 scale-75 transition"></i>
+              </label>
+            </div>
+            <div>
+              <input type="checkbox" id="com-4" name="services" value="Commercial: Conference & Meeting Rooms" class="service-checkbox hidden" />
+              <label for="com-4" class="flex items-center justify-between px-4 py-3 rounded-xl border border-gray-200 text-sm font-medium cursor-pointer hover:border-brand-gold transition">
+                <span>Conference &amp; Meeting Rooms</span>
+                <i class="fa-solid fa-check check-icon opacity-0 scale-75 transition"></i>
+              </label>
+            </div>
+            <div>
+              <input type="checkbox" id="com-5" name="services" value="Commercial: Modular Workstations" class="service-checkbox hidden" />
+              <label for="com-5" class="flex items-center justify-between px-4 py-3 rounded-xl border border-gray-200 text-sm font-medium cursor-pointer hover:border-brand-gold transition">
+                <span>Modular Workstations</span>
+                <i class="fa-solid fa-check check-icon opacity-0 scale-75 transition"></i>
+              </label>
+            </div>
+            <div>
+              <input type="checkbox" id="com-6" name="services" value="Commercial: Complete Office Setup" class="service-checkbox hidden" />
+              <label for="com-6" class="flex items-center justify-between px-4 py-3 rounded-xl border border-gray-200 text-sm font-medium cursor-pointer hover:border-brand-gold transition">
+                <span>Complete Office Setup</span>
+                <i class="fa-solid fa-check check-icon opacity-0 scale-75 transition"></i>
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. RESIDENTIAL INTERIOR WORK -->
+        <div id="cat-residential" class="category-box bg-white rounded-2xl p-6 sm:p-8 border border-gray-200/80 shadow-sm transition">
+          <div class="flex items-center gap-3 mb-5 pb-4 border-b border-gray-100">
+            <div class="w-10 h-10 rounded-xl bg-brand-cream text-brand-red flex items-center justify-center text-lg">
+              <i class="fa-solid fa-house-chimney"></i>
+            </div>
+            <div>
+              <h2 class="font-heading font-bold text-xl text-brand-charcoal">Residential Interior Work</h2>
+              <p class="text-xs text-brand-muted">Homes, modular kitchens, wardrobes &amp; living spaces</p>
+            </div>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-3">
+            <div>
+              <input type="checkbox" id="res-1" name="services" value="Residential: Complete Home Interiors" class="service-checkbox hidden" />
+              <label for="res-1" class="flex items-center justify-between px-4 py-3 rounded-xl border border-gray-200 text-sm font-medium cursor-pointer hover:border-brand-gold transition">
+                <span>Complete Home Interiors</span>
+                <i class="fa-solid fa-check check-icon opacity-0 scale-75 transition"></i>
+              </label>
+            </div>
+            <div>
+              <input type="checkbox" id="res-2" name="services" value="Residential: Modular Kitchens" class="service-checkbox hidden" />
+              <label for="res-2" class="flex items-center justify-between px-4 py-3 rounded-xl border border-gray-200 text-sm font-medium cursor-pointer hover:border-brand-gold transition">
+                <span>Modular Kitchens</span>
+                <i class="fa-solid fa-check check-icon opacity-0 scale-75 transition"></i>
+              </label>
+            </div>
+            <div>
+              <input type="checkbox" id="res-3" name="services" value="Residential: Wardrobes" class="service-checkbox hidden" />
+              <label for="res-3" class="flex items-center justify-between px-4 py-3 rounded-xl border border-gray-200 text-sm font-medium cursor-pointer hover:border-brand-gold transition">
+                <span>Wardrobes</span>
+                <i class="fa-solid fa-check check-icon opacity-0 scale-75 transition"></i>
+              </label>
+            </div>
+            <div>
+              <input type="checkbox" id="res-4" name="services" value="Residential: Bedroom & Living Room Interiors" class="service-checkbox hidden" />
+              <label for="res-4" class="flex items-center justify-between px-4 py-3 rounded-xl border border-gray-200 text-sm font-medium cursor-pointer hover:border-brand-gold transition">
+                <span>Bedroom &amp; Living Room Interiors</span>
+                <i class="fa-solid fa-check check-icon opacity-0 scale-75 transition"></i>
+              </label>
+            </div>
+            <div>
+              <input type="checkbox" id="res-5" name="services" value="Residential: TV Units" class="service-checkbox hidden" />
+              <label for="res-5" class="flex items-center justify-between px-4 py-3 rounded-xl border border-gray-200 text-sm font-medium cursor-pointer hover:border-brand-gold transition">
+                <span>TV Units</span>
+                <i class="fa-solid fa-check check-icon opacity-0 scale-75 transition"></i>
+              </label>
+            </div>
+            <div>
+              <input type="checkbox" id="res-6" name="services" value="Residential: Customized Home Furniture" class="service-checkbox hidden" />
+              <label for="res-6" class="flex items-center justify-between px-4 py-3 rounded-xl border border-gray-200 text-sm font-medium cursor-pointer hover:border-brand-gold transition">
+                <span>Customized Home Furniture</span>
+                <i class="fa-solid fa-check check-icon opacity-0 scale-75 transition"></i>
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. TURNKEY INTERIOR SOLUTIONS -->
+        <div id="cat-turnkey" class="category-box bg-white rounded-2xl p-6 sm:p-8 border border-gray-200/80 shadow-sm transition">
+          <div class="flex items-center gap-3 mb-5 pb-4 border-b border-gray-100">
+            <div class="w-10 h-10 rounded-xl bg-brand-cream text-brand-red flex items-center justify-center text-lg">
+              <i class="fa-solid fa-key"></i>
+            </div>
+            <div>
+              <h2 class="font-heading font-bold text-xl text-brand-charcoal">Turnkey Interior Solutions</h2>
+              <p class="text-xs text-brand-muted">End-to-end civil, electrical, painting, ceiling &amp; networking execution</p>
+            </div>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-3">
+            <div>
+              <input type="checkbox" id="turn-1" name="services" value="Turnkey: Complete Interior Execution" class="service-checkbox hidden" />
+              <label for="turn-1" class="flex items-center justify-between px-4 py-3 rounded-xl border border-gray-200 text-sm font-medium cursor-pointer hover:border-brand-gold transition">
+                <span>Complete Interior Execution</span>
+                <i class="fa-solid fa-check check-icon opacity-0 scale-75 transition"></i>
+              </label>
+            </div>
+            <div>
+              <input type="checkbox" id="turn-2" name="services" value="Turnkey: Civil & Carpentry Work" class="service-checkbox hidden" />
+              <label for="turn-2" class="flex items-center justify-between px-4 py-3 rounded-xl border border-gray-200 text-sm font-medium cursor-pointer hover:border-brand-gold transition">
+                <span>Civil &amp; Carpentry Work</span>
+                <i class="fa-solid fa-check check-icon opacity-0 scale-75 transition"></i>
+              </label>
+            </div>
+            <div>
+              <input type="checkbox" id="turn-3" name="services" value="Turnkey: Electrical Work" class="service-checkbox hidden" />
+              <label for="turn-3" class="flex items-center justify-between px-4 py-3 rounded-xl border border-gray-200 text-sm font-medium cursor-pointer hover:border-brand-gold transition">
+                <span>Electrical Work</span>
+                <i class="fa-solid fa-check check-icon opacity-0 scale-75 transition"></i>
+              </label>
+            </div>
+            <div>
+              <input type="checkbox" id="turn-4" name="services" value="Turnkey: Painting & Polishing" class="service-checkbox hidden" />
+              <label for="turn-4" class="flex items-center justify-between px-4 py-3 rounded-xl border border-gray-200 text-sm font-medium cursor-pointer hover:border-brand-gold transition">
+                <span>Painting &amp; Polishing</span>
+                <i class="fa-solid fa-check check-icon opacity-0 scale-75 transition"></i>
+              </label>
+            </div>
+            <div>
+              <input type="checkbox" id="turn-5" name="services" value="Turnkey: False Ceiling & Flooring" class="service-checkbox hidden" />
+              <label for="turn-5" class="flex items-center justify-between px-4 py-3 rounded-xl border border-gray-200 text-sm font-medium cursor-pointer hover:border-brand-gold transition">
+                <span>False Ceiling &amp; Flooring</span>
+                <i class="fa-solid fa-check check-icon opacity-0 scale-75 transition"></i>
+              </label>
+            </div>
+            <div>
+              <input type="checkbox" id="turn-6" name="services" value="Turnkey: Networking & Cabling" class="service-checkbox hidden" />
+              <label for="turn-6" class="flex items-center justify-between px-4 py-3 rounded-xl border border-gray-200 text-sm font-medium cursor-pointer hover:border-brand-gold transition">
+                <span>Networking &amp; Cabling</span>
+                <i class="fa-solid fa-check check-icon opacity-0 scale-75 transition"></i>
+              </label>
+            </div>
+            <div class="sm:col-span-2">
+              <input type="checkbox" id="turn-7" name="services" value="Turnkey: Finishing & Installation" class="service-checkbox hidden" />
+              <label for="turn-7" class="flex items-center justify-between px-4 py-3 rounded-xl border border-gray-200 text-sm font-medium cursor-pointer hover:border-brand-gold transition">
+                <span>Finishing &amp; Installation</span>
+                <i class="fa-solid fa-check check-icon opacity-0 scale-75 transition"></i>
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4. FURNITURE MANUFACTURING -->
+        <div id="cat-furniture" class="category-box bg-white rounded-2xl p-6 sm:p-8 border border-gray-200/80 shadow-sm transition">
+          <div class="flex items-center gap-3 mb-5 pb-4 border-b border-gray-100">
+            <div class="w-10 h-10 rounded-xl bg-brand-cream text-brand-red flex items-center justify-center text-lg">
+              <i class="fa-solid fa-couch"></i>
+            </div>
+            <div>
+              <h2 class="font-heading font-bold text-xl text-brand-charcoal">Furniture Manufacturing</h2>
+              <p class="text-xs text-brand-muted">In-house customized office &amp; commercial furniture solutions</p>
+            </div>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-3">
+            <div>
+              <input type="checkbox" id="fur-1" name="services" value="Furniture: Modular Office Furniture" class="service-checkbox hidden" />
+              <label for="fur-1" class="flex items-center justify-between px-4 py-3 rounded-xl border border-gray-200 text-sm font-medium cursor-pointer hover:border-brand-gold transition">
+                <span>Modular Office Furniture</span>
+                <i class="fa-solid fa-check check-icon opacity-0 scale-75 transition"></i>
+              </label>
+            </div>
+            <div>
+              <input type="checkbox" id="fur-2" name="services" value="Furniture: Customized Workstations" class="service-checkbox hidden" />
+              <label for="fur-2" class="flex items-center justify-between px-4 py-3 rounded-xl border border-gray-200 text-sm font-medium cursor-pointer hover:border-brand-gold transition">
+                <span>Customized Workstations</span>
+                <i class="fa-solid fa-check check-icon opacity-0 scale-75 transition"></i>
+              </label>
+            </div>
+            <div>
+              <input type="checkbox" id="fur-3" name="services" value="Furniture: Executive Tables & Desks" class="service-checkbox hidden" />
+              <label for="fur-3" class="flex items-center justify-between px-4 py-3 rounded-xl border border-gray-200 text-sm font-medium cursor-pointer hover:border-brand-gold transition">
+                <span>Executive Tables &amp; Desks</span>
+                <i class="fa-solid fa-check check-icon opacity-0 scale-75 transition"></i>
+              </label>
+            </div>
+            <div>
+              <input type="checkbox" id="fur-4" name="services" value="Furniture: Conference Tables" class="service-checkbox hidden" />
+              <label for="fur-4" class="flex items-center justify-between px-4 py-3 rounded-xl border border-gray-200 text-sm font-medium cursor-pointer hover:border-brand-gold transition">
+                <span>Conference Tables</span>
+                <i class="fa-solid fa-check check-icon opacity-0 scale-75 transition"></i>
+              </label>
+            </div>
+            <div>
+              <input type="checkbox" id="fur-5" name="services" value="Furniture: Storage Cabinets" class="service-checkbox hidden" />
+              <label for="fur-5" class="flex items-center justify-between px-4 py-3 rounded-xl border border-gray-200 text-sm font-medium cursor-pointer hover:border-brand-gold transition">
+                <span>Storage Cabinets</span>
+                <i class="fa-solid fa-check check-icon opacity-0 scale-75 transition"></i>
+              </label>
+            </div>
+            <div>
+              <input type="checkbox" id="fur-6" name="services" value="Furniture: Reception Counters" class="service-checkbox hidden" />
+              <label for="fur-6" class="flex items-center justify-between px-4 py-3 rounded-xl border border-gray-200 text-sm font-medium cursor-pointer hover:border-brand-gold transition">
+                <span>Reception Counters</span>
+                <i class="fa-solid fa-check check-icon opacity-0 scale-75 transition"></i>
+              </label>
+            </div>
+            <div class="sm:col-span-2">
+              <input type="checkbox" id="fur-7" name="services" value="Furniture: Customized Furniture as per Requirements" class="service-checkbox hidden" />
+              <label for="fur-7" class="flex items-center justify-between px-4 py-3 rounded-xl border border-gray-200 text-sm font-medium cursor-pointer hover:border-brand-gold transition">
+                <span>Customized Furniture as per Requirements</span>
+                <i class="fa-solid fa-check check-icon opacity-0 scale-75 transition"></i>
+              </label>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- RIGHT COLUMN: STICKY CLIENT DETAILS & SUMMARY (4 COLS) -->
+      <div class="lg:col-span-4 lg:sticky lg:top-24 space-y-6">
+        <div class="bg-white rounded-2xl p-6 sm:p-7 border border-brand-gold/35 shadow-md space-y-5">
+          <div>
+            <span class="text-xs font-semibold uppercase tracking-wider text-brand-gold">Final Step</span>
+            <h3 class="font-heading font-bold text-2xl text-brand-charcoal mt-0.5">Your Project Details</h3>
+          </div>
+
+          <!-- Selected Services Counter -->
+          <div class="bg-brand-cream rounded-xl p-3.5 border border-brand-gold/20">
+            <div class="flex justify-between items-center text-xs font-semibold text-brand-charcoal mb-1.5">
+              <span>Selected Services</span>
+              <span id="selected-count" class="bg-brand-red text-white px-2 py-0.5 rounded-full">0</span>
+            </div>
+            <p id="selected-preview" class="text-xs text-brand-muted leading-relaxed">
+              Select one or more items from the left to include in your quote request.
+            </p>
+          </div>
+
+          <!-- Form Inputs -->
+          <div class="space-y-3.5">
+            <div>
+              <label class="block text-xs font-semibold text-brand-charcoal mb-1">Full Name *</label>
+              <input type="text" name="name" required placeholder="Your Name" class="w-full px-3.5 py-2.5 text-sm rounded-lg border border-gray-200 focus:outline-none focus:border-brand-red" />
+            </div>
+
+            <div>
+              <label class="block text-xs font-semibold text-brand-charcoal mb-1">Phone / WhatsApp *</label>
+              <input type="tel" name="phone" required placeholder="e.g. 98765 43210" class="w-full px-3.5 py-2.5 text-sm rounded-lg border border-gray-200 focus:outline-none focus:border-brand-red" />
+            </div>
+
+            <div class="grid grid-cols-2 gap-3">
+              <div>
+                <label class="block text-xs font-semibold text-brand-charcoal mb-1">City / Site Location</label>
+                <input type="text" name="location" placeholder="e.g. Chandigarh" class="w-full px-3.5 py-2.5 text-sm rounded-lg border border-gray-200 focus:outline-none focus:border-brand-red" />
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-brand-charcoal mb-1">Approx. Area</label>
+                <input type="text" name="area" placeholder="e.g. 1500 sq.ft" class="w-full px-3.5 py-2.5 text-sm rounded-lg border border-gray-200 focus:outline-none focus:border-brand-red" />
+              </div>
+            </div>
+
+            <div>
+              <label class="block text-xs font-semibold text-brand-charcoal mb-1">Additional Notes</label>
+              <textarea name="message" rows="3" placeholder="Timeline, budget range, or any specific design requirement..." class="w-full px-3.5 py-2.5 text-sm rounded-lg border border-gray-200 focus:outline-none focus:border-brand-red"></textarea>
+            </div>
+          </div>
+
+          <button type="submit" class="w-full bg-brand-red hover:bg-brand-redDark text-white font-semibold py-3.5 rounded-xl transition shadow-md flex items-center justify-center gap-2 cursor-pointer">
+            <i class="fa-brands fa-whatsapp text-lg"></i>
+            Send Detailed Quote on WhatsApp
+          </button>
+
+          <p class="text-[11px] text-center text-brand-muted">
+            Or call us directly at <a href="tel:+919915381141" class="text-brand-red font-semibold hover:underline">+91 99153 81141</a>
+          </p>
+        </div>
+      </div>
+
+    </form>
+  </main>
+
+  <!-- ==================== SCRIPT FOR LIVE SUMMARY & WHATSAPP ==================== -->
+  <script>
+    const checkboxes = document.querySelectorAll('.service-checkbox');
+    const countBadge = document.getElementById('selected-count');
+    const previewText = document.getElementById('selected-preview');
+    const quoteForm = document.getElementById('detailed-quote-form');
+
+    // Update live summary whenever a service is checked/unchecked
+    function updateSummary() {
+      const selected = Array.from(checkboxes)
+        .filter((cb) => cb.checked)
+        .map((cb) => cb.value);
+
+      countBadge.textContent = selected.length;
+      if (selected.length === 0) {
+        previewText.textContent = 'Select one or more items from the left to include in your quote request.';
+      } else {
+        previewText.textContent = selected.join(' • ');
+      }
+    }
+
+    checkboxes.forEach((cb) => cb.addEventListener('change', updateSummary));
+
+    // Auto-scroll & highlight category if opened via URL parameter (e.g. quote.html?category=commercial)
+    const params = new URLSearchParams(window.location.search);
+    const categoryParam = params.get('category');
+    if (categoryParam) {
+      const targetBox = document.getElementById(`cat-${categoryParam}`);
+      if (targetBox) {
+        targetBox.classList.add('ring-2', 'ring-brand-red', 'border-brand-red');
+        setTimeout(() => {
+          targetBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }, 250);
+      }
+    }
+
+    // Handle Form Submit -> Formatted WhatsApp Message
+    quoteForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+
+      const selectedServices = Array.from(checkboxes)
+        .filter((cb) => cb.checked)
+        .map((cb) => `- ${cb.value}`);
+
+      if (selectedServices.length === 0) {
+        alert('Please select at least one service from the list.');
+        return;
+      }
+
+      const data = new FormData(quoteForm);
+      const name = data.get('name') || '';
+      const phone = data.get('phone') || '';
+      const location = data.get('location') || 'Not specified';
+      const area = data.get('area') || 'Not specified';
+      const message = data.get('message') || 'N/A';
+
+      const whatsappText =
+        `Hello NS Interior,%0A` +
+        `*Detailed Project Quote Request*%0A%0A` +
+        `*Client Details:*%0A` +
+        `Name: ${encodeURIComponent(name)}%0A` +
+        `Phone: ${encodeURIComponent(phone)}%0A` +
+        `Location: ${encodeURIComponent(location)}%0A` +
+        `Approx. Area: ${encodeURIComponent(area)}%0A%0A` +
+        `*Selected Work:*%0A` +
+        `${encodeURIComponent(selectedServices.join('\n'))}%0A%0A` +
+        `*Additional Notes:*%0A` +
+        `${encodeURIComponent(message)}`;
+
+      window.open(`https://wa.me/919915381141?text=${whatsappText}`, '_blank');
+    });
+  </script>
+</body>
+</html>
